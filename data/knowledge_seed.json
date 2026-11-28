@@ -1,0 +1,14 @@
+{
+  "facts": [
+    {"title": "Jakarta", "fact": "Jakarta adalah ibu kota Indonesia.", "place": "Indonesia"},
+    {"title": "Indonesia", "fact": "Indonesia adalah negara kepulauan.", "place": "Asia Tenggara"},
+    {"title": "Bandung", "fact": "Bandung adalah kota di Jawa Barat.", "place": "Jawa Barat"},
+    {"title": "Surabaya", "fact": "Surabaya adalah kota di Jawa Timur.", "place": "Jawa Timur"},
+    {"title": "Yogyakarta", "fact": "Yogyakarta adalah kota di Jawa Tengah.", "place": "Jawa Tengah"},
+    {"title": "Bahasa Indonesia", "fact": "Bahasa Indonesia adalah bahasa resmi Indonesia.", "place": "Indonesia"},
+    {"title": "KBBI", "fact": "KBBI adalah Kamus Besar Bahasa Indonesia.", "place": "Indonesia"},
+    {"title": "Kamus", "fact": "Kamus adalah buku yang memuat daftar kata dan arti kata.", "place": "Indonesia"},
+    {"title": "Buku", "fact": "Buku adalah kumpulan halaman berisi tulisan atau gambar.", "place": "Indonesia"},
+    {"title": "Kopi", "fact": "Kopi adalah minuman yang dibuat dari biji kopi.", "place": "Indonesia"}
+  ]
+}

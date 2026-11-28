@@ -1,23 +1,25 @@
 {
   "kategori": {
-    "sapaan": ["halo", "hai", "pagi", "siang", "sore", "malam", "selamat", "permisi", "terima", "kasih", "sama", "jumpa", "kenalan", "perkenalkan"],
-    "identitas": ["rel", "ai", "asisten", "kecil", "lokal", "nama", "diri", "dirimu", "identitas", "dari", "mana", "asal", "buatan", "pintar", "belajar", "tahu", "paham", "mengerti"],
-    "kemampuan": ["bisa", "bantu", "membantu", "ngobrol", "bicara", "hitung", "menghitung", "baca", "membaca", "tulis", "menulis", "catat", "catatan", "cek", "waktu", "jam", "tanggal", "jalankan", "perintah", "izin", "izinmu", "simpan", "simpanlah"],
-    "pertanyaan": ["apa", "siapa", "kamu", "saya", "aku", "dia", "ini", "itu", "mana", "kenapa", "bagaimana", "berapa", "yang", "dan", "atau", "tidak", "bukan", "ya", "sih", "dong", "ya", "lagi"],
-    "benda": ["apel", "buku", "kopi", "susu", "air", "beras", "telur", "payung", "kunci", "meja", "kursi", "hp", "baterai", "lampu", "kamar", "rumah", "jalan", "pasar", "sekolah", "kantor", "dompet", "kertas", "pena", "jam", "kaus", "sepatu"],
-    "sifat": ["besar", "kecil", "panjang", "pendek", "panas", "dingin", "baru", "lama", "cepat", "lambat", "ringan", "berat", "murah", "mahal", "rapi", "bersih", "kotor", "bagus", "buruk", "sibuk"],
-    "kerja": ["makan", "minum", "beli", "jual", "baca", "tulis", "simpan", "buka", "tutup", "bangun", "tidur", "jalan", "lari", "duduk", "berdiri", "kerja", "istirahat", "kirim", "terima", "cuci", "bersihkan"],
-    "waktu": ["sekarang", "besok", "kemarin", "pagi", "siang", "sore", "malam", "menit", "jam", "hari", "minggu", "bulan", "tahun", "detik", "lalu", "nanti", "sebentar"],
-    "tempat": ["bandung", "jakarta", "surabaya", "yogyakarta", "malang", "semarang", "medan", "makassar", "bogor", "depok", "indonesia", "jawa", "sumatera", "kalimantan", "sulawesi", "papua"],
-    "nama": ["ari", "budi", "siti", "rina", "dimas", "ayu", "rizky", "nadia", "fajar", "lina", "bima", "adi", "putri", "rafi", "nabila", "dinda", "satria", "mega", "yuda", "tania"],
-    "hitungan": ["plus", "tambah", "kurang", "kali", "bagi", "dibagi", "dikali", "jumlah", "selisih", "hasil", "sisa", "persen", "akar", "pangkat", "lebih", "besar", "kecil", "urut", "berapa"]
+    "sapaan": ["halo", "halo?", "hai", "yo", "hmm", "permisi", "pagi", "siang", "sore", "malam", "selamat", "assalamualaikum", "terima kasih", "sama-sama", "sampai jumpa", "kenalan", "perkenalkan", "hallo", "hi"],
+    "identitas": ["build0", "ai", "asisten", "kecil", "lokal", "offline", "nama", "diri", "dirimu", "identitas", "dari", "mana", "asal", "buatan", "pintar", "belajar", "tahu", "paham", "mengerti", "membantu"],
+    "kemampuan": ["bisa", "bantu", "membantu", "ngobrol", "bicara", "hitung", "menghitung", "baca", "membaca", "tulis", "menulis", "catat", "catatan", "cek", "waktu", "jam", "tanggal", "jalankan", "perintah", "izin", "simpan"],
+    "pertanyaan": ["apa", "siapa", "kamu", "saya", "aku", "dia", "ini", "itu", "mana", "kenapa", "mengapa", "bagaimana", "gimana", "berapa", "yang", "dan", "atau", "tidak", "bukan", "ya", "sih", "dong", "lagi", "maksudnya", "contohnya", "lanjutkan", "ulang"],
+    "benda": ["apel", "buku", "kopi", "susu", "air", "beras", "telur", "payung", "kunci", "meja", "kursi", "hp", "handphone", "baterai", "lampu", "kamar", "rumah", "jalan", "pasar", "sekolah", "kantor", "dompet", "kertas", "pena", "jam", "kaus", "sepatu", "nasi", "sayur", "buah", "roti", "teh", "sabun", "komputer", "pc", "android"],
+    "sifat": ["besar", "kecil", "panjang", "pendek", "panas", "dingin", "baru", "lama", "cepat", "lambat", "ringan", "berat", "murah", "mahal", "rapi", "bersih", "kotor", "bagus", "buruk", "sibuk", "sulit", "mudah", "penting", "jelas", "ragu"],
+    "kerja": ["makan", "minum", "beli", "jual", "baca", "tulis", "simpan", "buka", "tutup", "bangun", "tidur", "jalan", "lari", "duduk", "berdiri", "kerja", "istirahat", "kirim", "terima", "cuci", "bersihkan", "cari", "jelaskan", "ulang", "minta", "cek"],
+    "waktu": ["sekarang", "besok", "kemarin", "pagi", "siang", "sore", "malam", "menit", "jam", "hari", "minggu", "bulan", "tahun", "detik", "lalu", "nanti", "sebentar", "sore", "malam", "tadi", "nanti"],
+    "tempat": ["bandung", "jakarta", "surabaya", "yogyakarta", "malang", "semarang", "medan", "makassar", "bogor", "depok", "indonesia", "jawa", "sumatera", "kalimantan", "sulawesi", "papua", "palembang", "padang", "manado", "samarinda"],
+    "nama": ["ari", "budi", "siti", "rina", "dimas", "ayu", "rizky", "nadia", "fajar", "lina", "bima", "adi", "putri", "rafi", "nabila", "dinda", "satria", "mega", "yuda", "tania", "ucup", "iwan", "sari", "tono", "wati"],
+    "hitungan": ["plus", "tambah", "kurang", "kali", "bagi", "dibagi", "dikali", "jumlah", "selisih", "hasil", "sisa", "persen", "akar", "pangkat", "lebih", "besar", "kecil", "urut", "berapa", "sama"],
+    "bahasa": ["indonesia", "inggris", "jawa", "sunda", "bahasa", "kata", "kalimat", "arti", "sinonim", "antonim", "kamus", "definisi", "terjemahkan", "bahasa indonesia", "bahasa inggris"],
+    "sekolah": ["belajar", "murid", "guru", "buku", "pensil", "kelas", "ujian", "soal", "jawaban", "pelajaran", "matematika", "membaca", "menulis", "sekolah", "kampus"],
+    "teknologi": ["komputer", "pc", "android", "termux", "hp", "internet", "offline", "aplikasi", "program", "kode", "python", "ai", "model", "data", "checkpoint", "training"]
   },
   "kata_dasar": [
-    "aku", "kamu", "saya", "dia", "kita", "mereka", "ini", "itu", "sini", "sana",
-    "ada", "tidak", "bukan", "ya", "jika", "kalau", "lalu", "jadi", "karena", "supaya",
-    "dan", "atau", "dengan", "untuk", "pada", "ke", "dari", "di", "yang", "sebuah",
-    "sangat", "lebih", "paling", "sama", "lain", "baru", "sudah", "belum", "sedang",
-    "mau", "ingin", "perlu", "harus", "boleh", "bisa", "tidak", "jangan", "tolong",
-    "apakah", "benar", "salah", "coba", "lagi", "sekali", "semuanya", "semua", "beberapa"
+    "aku", "kamu", "saya", "dia", "kita", "mereka", "ini", "itu", "sini", "sana", "ada", "tidak", "bukan", "ya", "jika", "kalau", "lalu", "jadi", "karena", "supaya",
+    "dan", "atau", "dengan", "untuk", "pada", "ke", "dari", "di", "yang", "sebuah", "sangat", "lebih", "paling", "sama", "lain", "baru", "sudah", "belum", "sedang",
+    "mau", "ingin", "perlu", "harus", "boleh", "bisa", "jangan", "tolong", "apakah", "benar", "salah", "coba", "lagi", "sekali", "semuanya", "semua", "beberapa",
+    "apa", "siapa", "kamu", "saya", "aku", "ini", "itu", "mana", "kenapa", "bagaimana", "berapa", "karena", "jika", "kalau", "lalu", "jadi", "tetapi", "namun",
+    "halo", "hai", "selamat", "terima", "kasih", "sama-sama", "maaf", "tolong", "bisa", "tidak", "paham", "belum", "coba", "ulangi", "kalimat", "sederhana"
   ]
 }
