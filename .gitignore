@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+checkpoints/*.pt
+checkpoints/*.npz
+checkpoints/*.json
+checkpoints/rel_*
+logs/
+
+# Data generated; can be recreated by training/template_generator.py
+data/stage_*_generated.txt
+data/heldout/*.txt
+data/guard_intents.jsonl
+
+memory.sqlite3*

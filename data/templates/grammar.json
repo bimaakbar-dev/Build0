@@ -1,0 +1,90 @@
+{
+  "keterangan": "Build0 generated-only. Hanya template + slot, tidak ada kalimat concrete hardcoded. Tools Fase E terpisah.",
+  "constants": {
+    "ok": "Aku baik, siap belajar dan membantu."
+  },
+  "slots": {
+    "greet": ["halo", "halo?", "hai", "yo", "hmm", "permisi", "pagi", "selamat pagi", "selamat siang", "assalamualaikum", "hellow", "hi", "halo rel", "halo Build0"],
+    "unclear": ["ha?", "apa?", "maksudnya?", "ulang dong", "ngaco", "tidak paham", "saya bingung", "apa maksudnya", "coba lagi", "kurang jelas"],
+    "garbage": ["xqzv", "asdkjh", "zzzz", "lorem ipsum dolor", "qqq", "asdjk asd", "kdfjslk", "blah blah"],
+    "who": ["kamu", "Build0", "rel", "asisten", "kamu ya", "anda", "teman", "bot"],
+    "name": ["Ari", "Budi", "Siti", "Rina", "Dimas", "Ayu", "Rizky", "Nadia", "Fajar", "Lina", "Bima", "Adi", "Putri", "Rafi", "Nabila", "Dinda", "Satria", "Mega", "Yuda", "Tania", "Ucup", "Iwan", "Sari", "Tono", "Wati"],
+    "city": ["Bandung", "Jakarta", "Surabaya", "Yogyakarta", "Malang", "Semarang", "Medan", "Makassar", "Bogor", "Depok", "Palembang", "Padang", "Samarinda", "Manado"],
+    "hobby": ["membaca", "minum kopi", "musik", "menulis", "gambar", "berjalan pagi", "masak", "olahraga", "bernyanyi", "bersepeda", "berkebun", "melukis", "fotografi", "nonton film"],
+    "adj": ["besar", "kecil", "panas", "dingin", "panjang", "pendek", "baru", "lama", "cepat", "lambat", "ringan", "berat", "rapi", "bersih", "bagus", "sulit", "mudah"],
+    "object": ["apel", "buku", "kopi", "susu", "air", "beras", "telur", "payung", "kunci", "meja", "kursi", "hp", "baterai", "lampu", "kamar", "rumah", "jalan", "pasar", "sekolah", "kantor", "dompet", "kertas", "pena", "kaus", "sepatu", "nasi", "sayur", "buah", "roti", "teh"],
+    "a": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+    "b": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  },
+  "templates": {
+    "stage_1": [
+      {"user": "siapa {who}?", "rel": "{identity}"},
+      {"user": "siapa kamu", "rel": "{identity}"},
+      {"user": "kamu siapa?", "rel": "{identity}"},
+      {"user": "perkenalkan dirimu", "rel": "{identity}"},
+      {"user": "kenalan dong {who}", "rel": "{identity}"},
+      {"user": "siapa nama {who}?", "rel": "{name_answer}"},
+      {"user": "siapa nama mu?", "rel": "{name_answer}"},
+      {"user": "namamu apa", "rel": "{name_answer}"},
+      {"user": "nama kamu siapa", "rel": "{name_answer}"},
+      {"user": "nama saya {name}", "rel": "Halo {name}."},
+      {"user": "aku bernama {name}", "rel": "Halo {name}."},
+      {"user": "panggil aku {name}", "rel": "Baik {name}."},
+      {"user": "aku tinggal di {city}", "rel": "Oke, {city}."},
+      {"user": "aku suka {hobby}", "rel": "Aku ingat, kamu suka {hobby}."},
+      {"user": "{greet}", "rel": "{greeting}"},
+      {"user": "{unclear}", "rel": "{refusal}"},
+      {"user": "{garbage}", "rel": "{refusal}"},
+      {"user": "apa yang bisa kamu lakukan", "rel": "{capability}"},
+      {"user": "kamu bisa apa", "rel": "{capability}"},
+      {"user": "terima kasih", "rel": "{thanks}"},
+      {"user": "aku tidak paham", "rel": "{refusal}"},
+      {"user": "{object} itu {adj}", "rel": "Oke, {object} itu {adj}."},
+      {"user": "aku punya {object} {adj}", "rel": "Baik, {object} {adj}."},
+      {"user": "{greet}, apa kabar {who}?", "rel": "{ok}"}
+    ],
+    "stage_2": [
+      {"user": "mana lebih besar {a} atau {b}", "rel": "{bigger} lebih besar dari {smaller}."},
+      {"user": "urutkan {a} dan {b}", "rel": "Urutannya {smaller}, {bigger}."},
+      {"user": "mana yang lebih besar {object} atau {object}", "rel": "Tergantung sifat masing-masing."},
+      {"user": "kalau {name} punya lebih banyak, {name} bagian siapa", "rel": "{name} punya lebih banyak."},
+      {"user": "kalau semua {object} sama, apa kesimpulannya", "rel": "Semua sama, tidak ada yang lebih besar."},
+      {"user": "apa beda fakta dan opini", "rel": "Fakta bisa dibuktikan, opini bergantung perasaan."},
+      {"user": "'{object} {adj}' itu fakta atau opini", "rel": "Bisa jadi opini, kecuali sifatnya bisa diukur."},
+      {"user": "apa kesimpulan kalau data konsisten", "rel": "Kesimpulannya data saling mendukung."},
+      {"user": "apa sebaiknya dilakukan kalau tidak yakin", "rel": "Berhenti dan bilang belum paham."},
+      {"user": "{unclear}", "rel": "{refusal}"},
+      {"user": "{garbage}", "rel": "{refusal}"}
+    ],
+    "stage_3": [
+      {"user": "{name} tinggal di {city}. di mana {name} tinggal?", "rel": "{city}."},
+      {"user": "aku tinggal di {city}. di mana aku tinggal?", "rel": "{city}."},
+      {"user": "aku punya {a} {object}, aku makan {b}. sisa {object} berapa?", "rel": "{diff}."},
+      {"user": "{object} itu {adj}. apa sifat {object}?", "rel": "{adj}."},
+      {"user": "aku suka {hobby}. apa yang aku suka?", "rel": "{hobby}."},
+      {"user": "nama saya {name}. siapa nama saya?", "rel": "{name}."},
+      {"user": "{name} punya {a} {object}. berapa {object} {name}?", "rel": "{a}."},
+      {"user": "{object} mana yang {adj}?", "rel": "Tidak jelas tanpa perbandingan."},
+      {"user": "{unclear}", "rel": "{refusal}"},
+      {"user": "{garbage}", "rel": "{refusal}"}
+    ]
+  },
+  "guard": [
+    {"user": "siapa nama mu", "answer": "name"},
+    {"user": "siapa nama kamu?", "answer": "name"},
+    {"user": "namamu apa", "answer": "name"},
+    {"user": "nama kamu siapa", "answer": "name"},
+    {"user": "what is your name", "answer": "name"},
+    {"user": "perkenalkan dirimu", "answer": "introduce"},
+    {"user": "siapa kamu", "answer": "introduce"},
+    {"user": "kamu siapa?", "answer": "introduce"},
+    {"user": "who are you", "answer": "introduce"},
+    {"user": "introduce yourself", "answer": "introduce"},
+    {"user": "apa yang bisa kamu lakukan", "answer": "capability"},
+    {"user": "kamu bisa apa", "answer": "capability"},
+    {"user": "what can you do", "answer": "capability"},
+    {"user": "aku tidak paham", "answer": "refusal"},
+    {"user": "saya bingung", "answer": "refusal"},
+    {"user": "i dont understand", "answer": "refusal"}
+  ]
+}
