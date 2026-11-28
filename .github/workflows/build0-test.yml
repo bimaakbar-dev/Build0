@@ -1,0 +1,51 @@
+name: Build0 Test
+
+# Tes AI di GitHub Actions tanpa artifact training penuh.
+on:
+  workflow_dispatch:
+    inputs:
+      epochs:
+        description: "Epoch smoke training"
+        default: "1"
+      max_steps:
+        description: "Max step smoke training"
+        default: "10"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: python -m pip install --upgrade pip numpy
+      - name: Syntax + unit smoke
+        run: |
+          python -m compileall -q src training agent tests
+          python tests/test_smoke.py
+          python agent/rel_agent.py --self-test
+      - name: Prepare generated dataset
+        run: |
+          python training/template_generator.py --count 300
+          python training/build_knowledge.py
+          rm -f data/heldout/stage_*_heldout.txt
+          python training/curriculum_manager.py --split-heldout --frac 0.15
+          python training/curriculum_manager.py --validate
+      - name: Smoke training (from scratch)
+        run: python training/train_stage.py --stage 1 --epochs "${{ inputs.epochs }}" --max-steps "${{ inputs.max_steps }}"
+      - name: Evaluate + baseline
+        run: |
+          mkdir -p logs
+          python training/baseline.py || true
+          python training/eval_harness.py || true
+      - name: Chat smoke
+        run: |
+          mkdir -p logs
+          printf "siapa nama mu?\nperkenalkan dirimu\nyo\nhalo\nha?\nDimana Jakarta?\n/exit\n" \
+            | python agent/rel_agent.py --no-color | tee logs/gh_chat_smoke.txt
+      - name: Upload test logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build0-test-logs
+          path: logs/
