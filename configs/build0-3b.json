@@ -1,0 +1,20 @@
+{
+  "name": "Build0-3B-target",
+  "note": "Target opsional ~3B dari nol. Butuh dataset besar, GPU/Colab, mixed precision, dan memory management; bukan untuk HP 6 GB.",
+  "vocab_size": 2048,
+  "d_model": 2560,
+  "n_heads": 20,
+  "n_layers": 36,
+  "block_size": 2048,
+  "ff_mult": 4,
+  "eps": 1e-5,
+  "seed": 42,
+  "batch_size": 1,
+  "grad_accum": 16,
+  "replay_frac": 0.3,
+  "heldout_frac": 0.15,
+  "mixed_precision": "bf16",
+  "gradient_checkpointing": true,
+  "optimizer": "adamw8bit",
+  "backend": "torch_cuda_colab"
+}
